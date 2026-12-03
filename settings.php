@@ -24,6 +24,9 @@
 
 defined('MOODLE_INTERNAL') || die();
 
+// The admin tree is built without loading the theme's lib.php, which defines THEME_GOIAS_DEFAULT_BRANDCOLOR.
+require_once(__DIR__ . '/lib.php');
+
 if ($ADMIN->fulltree) {
     $settings = new theme_boost_admin_settingspage_tabs('themesettinggoias', get_string('configtitle', 'theme_goias'));
 

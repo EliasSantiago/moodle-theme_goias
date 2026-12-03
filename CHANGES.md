@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.1 (2026-12-03)
+
+- Fixes the site administration pages (admin search and settings) failing with
+  "Undefined constant THEME_GOIAS_DEFAULT_BRANDCOLOR" when the theme is installed but
+  not active: settings.php now loads lib.php, where the constant is defined.
+
 ## 1.1.0 (2026-11-11)
 
 - Adopts the Design System Goiás (Expresso UI kit): Poppins typeface, Expresso greys,
