@@ -65,8 +65,8 @@ contrast** colour schemes.
 
 ## Support
 
-- Source code: https://github.com/EliasSantiago/moodle-goias
-- Bug tracker: https://github.com/EliasSantiago/moodle-goias/issues
+- Source code: https://github.com/EliasSantiago/moodle-theme_goias
+- Bug tracker: https://github.com/EliasSantiago/moodle-theme_goias/issues
 
 ## Privacy
 
